@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Galletas Mad</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="informacion.html">Información</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <h1>Atención al Cliente</h1>
+    <p>Utilice este formulario para gestionar sus pedidos personalizados o consultas técnicas.</p>
+    
+    <form action="#" method="post" class="formulario">
+        <label for="nombre">Nombre Completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="pedido">Línea de producto de interés:</label>
+        <select id="pedido" name="pedido">
+            <option value="clasicas">Cookies Clásicas</option>
+            <option value="premium">Pistacho Premium</option>
+            <option value="temporada">Edición Limitada</option>
+        </select>
+
+        <label>Preferencia de entrega:</label>
+        <div class="radios">
+            <input type="radio" id="tienda" name="entrega" value="tienda" checked> Recogida en local
+            <input type="radio" id="domicilio" name="entrega" value="domicilio"> Envío a domicilio
+        </div>
+
+        <label for="mensaje">Detalles del encargo:</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <button type="submit">Enviar Solicitud</button>
+    </form>
+
+    <br>
+    <img src="Imagenes/contacto.jpg.jpeg" alt="Visítenos en Galletas Mad">
+
+</body>
+</html>
